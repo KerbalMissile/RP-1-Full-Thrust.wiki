@@ -2,4 +2,7 @@ Welcome to the RP-1-Full-Thrust wiki!
 
 Here will be a wiki of what the mod does in its entirety, updates after each update that adds new things, ex. parts. Each type of part, addition, or change will have its own section, ex. Engines.
 
+Parts:
+- [RD-105 & RD-106](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Parts#rd-105--rd-106)
+
 <img width="666" height="375" alt="RP-1FTLogo2-removebg-preview" src="https://github.com/user-attachments/assets/8972cb2c-9c95-46c7-a9eb-2f0b0436c90f" />
