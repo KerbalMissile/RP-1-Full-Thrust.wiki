@@ -1,6 +1,6 @@
 # Better Hydrolox Plumes
 
-This basically just updates the existing hydrolox plumes, to more realistic and beautiful ones. I will say that we did NOT make these Waterfall plumes, it is pre-existing, we just coded it in to switch the engines with the old one to the new one. We do have two pics, one of the old (Picture 1) and one of the new (Picture 2).
+This basically just updates the existing hydrolox plumes to all hydrolox engines in the game, to more realistic and beautiful ones. I will say that we did NOT make these Waterfall plumes, it is pre-existing, we just coded it in to switch the engines with the old one to the new one. We do have two pics, one of the old (Picture 1) and one of the new (Picture 2).
 
 Picture 1: (WIP)
 
