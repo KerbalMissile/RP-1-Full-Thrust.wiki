@@ -12,6 +12,5 @@ Picture 2: Currently the only known (to us atleast) picture of the R-6 (We've re
 
 <img width="259" height="640" alt="image" src="https://github.com/user-attachments/assets/bb5fe5c5-a2ec-436c-8d45-456181e8edde" />
 
-
-***
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
