@@ -5,6 +5,7 @@ This basically just updates the existing hydrolox plumes, to more realistic and 
 Picture 1: (WIP)
 
 Picture 2: Picture of the updated Waterfall plumes on two RL-10's
+
 <img width="335" height="223" alt="image" src="https://github.com/user-attachments/assets/62926859-b781-4aa4-901d-6d2b8a064800" />
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
