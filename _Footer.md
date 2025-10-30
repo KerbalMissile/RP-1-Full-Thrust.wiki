@@ -1,1 +1,1 @@
-Join the Discord for help or more frequent update posts
+Join the Discord for help or more frequent update posts: https://discord.gg/p9EvTccemN 
