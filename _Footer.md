@@ -1,0 +1,1 @@
+Join the Discord for help or more frequent update posts
