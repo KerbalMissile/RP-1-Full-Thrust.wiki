@@ -8,4 +8,5 @@ Parts:
 Visual Changes:
 - [Hydrolox Plume Switch](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Visual-Changes#better-hydrolox-plumes)
 
-<img width="666" height="375" alt="RP-1FTLogo2-removebg-preview" src="https://github.com/user-attachments/assets/8972cb2c-9c95-46c7-a9eb-2f0b0436c90f" />
+Starting Scenarios
+- [Starting Scenarios](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Starting-Scenarios)
