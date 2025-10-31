@@ -12,6 +12,6 @@ Starting Scenarios
 - [Starting Scenarios](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Starting-Scenarios)
 
 Other Mod and Part RP-1 Configs
-- https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Other-Mods'-and-Parts'-RP‐1-Support#rp-1-support-for-other-mods-and-parts
+- [Mod + Part Configs](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Other-Mods'-and-Parts'-RP‐1-Support#rp-1-support-for-other-mods-and-parts)
 
 <img width="666" height="375" alt="RP-1FTLogo2-removebg-preview" src="https://github.com/user-attachments/assets/f1b7bbe1-d3a1-41f4-a43c-9c0351001465" />
