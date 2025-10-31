@@ -15,6 +15,8 @@
 ### Engines:
 - Silly Photon Drives
    - Adds in photon drives to the game
+- B9 Aerospace
+   - Added the S.A.B.R.E. engine from B9 Aerospace into the game, there are known bugs with it, don't report a bug without checking the known bugs.
 
 ### Misc (Will be split up much more in V2.0.0):
 - Near Future Suite
