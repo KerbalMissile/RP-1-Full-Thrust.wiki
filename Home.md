@@ -10,3 +10,5 @@ Visual Changes:
 
 Starting Scenarios
 - [Starting Scenarios](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Starting-Scenarios)
+
+<img width="666" height="375" alt="RP-1FTLogo2-removebg-preview" src="https://github.com/user-attachments/assets/f1b7bbe1-d3a1-41f4-a43c-9c0351001465" />
