@@ -5,7 +5,9 @@ This basically just updates the existing hydrolox plumes to all hydrolox engines
 Note:
 - We have not **tested** all hydrolox engines in game, if one doesn't have the new one please open an issue and we'll fix it right away.
 
-Picture 1: (WIP)
+Picture 1: Picture of the old Waterfall Hydrolox Plumes on two RL-10's
+
+<img width="268" height="288" alt="image" src="https://github.com/user-attachments/assets/8cfd4dfd-6ecb-4179-9159-162e6c6c01a1" />
 
 Picture 2: Picture of the updated Waterfall plumes on two RL-10's
 
