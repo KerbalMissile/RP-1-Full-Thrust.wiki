@@ -7,7 +7,7 @@
    - Adds in a Drone Ship for booster landings.
 
 - Kerbal Reusability Expansion
-   - Adds in Landing Legs, RCS, and Gridfins for re-usable rockets.
+   - Adds in Landing Legs and Gridfins for re-usable rockets.
 
 ### Aerodynamic:
 - Ablative Airbrakes
@@ -20,7 +20,7 @@
 - B9 Aerospace
    - Added the S.A.B.R.E. engine from B9 Aerospace into the game, there are known bugs with it, don't report a bug without checking the known bugs.
 
-### Misc (Will be split up much more in V2.0.0):
+### Misc (Will be split up much more in V1.0.0):
 - Near Future Suite
    - Bunch of near future engines that could exist
 
