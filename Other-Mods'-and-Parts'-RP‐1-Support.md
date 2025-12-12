@@ -7,7 +7,7 @@
    - Adds in a Drone Ship for booster landings.
 
 - Kerbal Reusability Expansion
-   - Adds in Landing Legs and Gridfins for re-usable rockets.
+   - Adds in Landing Legs, RCS, and Gridfins for re-usable rockets.
 
 ### Aerodynamic:
 - Ablative Airbrakes
