@@ -20,6 +20,9 @@
 - B9 Aerospace
    - Added the S.A.B.R.E. engine from B9 Aerospace into the game, there are known bugs with it, don't report a bug without checking the known bugs.
 
+- RealScaleBoosters
+   - Added the Ariane V SRB to RP-1, it is supported but just has its RP-1 config set to false, we set it to true.
+
 ### Misc (Will be split up much more in V1.0.0):
 - Near Future Suite
    - Bunch of near future engines that could exist
@@ -32,6 +35,9 @@
 
 - MirrorShields
    - Adds in Mirror Shields for Interstellar Exploration!
+
+- Kerbal Attachment System
+   - Add a bunch of winches and such, all of these already have RP-1 configs but they are set to false so they do not show up, we set it to true.
 
 ### Power:
 - Luciole
