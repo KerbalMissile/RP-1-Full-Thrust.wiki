@@ -39,6 +39,9 @@
 - Kerbal Attachment System
    - Add a bunch of winches and such, all of these already have RP-1 configs but they are set to false so they do not show up, we set it to true.
 
+- SSPXr (Stockalike Station Parts Expansion Redux)
+   - Duplicated the greenhouse part for the advanced plant growth observation contract in the shuttle program.
+
 ### Power:
 - Luciole
    - We configured the tiny luciole panel and are working on a fix to remove or move the original tiny one, this is inline with real life based off the first solar powered probe.
