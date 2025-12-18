@@ -11,6 +11,9 @@ Visual Changes:
 Starting Scenarios
 - [Starting Scenarios](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Starting-Scenarios)
 
+Programs & Contracts
+- [Programs & Contracts](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Programs-&-Contracts)
+
 Other Mod and Part RP-1 Configs
 - [Mod + Part Configs](https://github.com/KerbalMissile/RP-1-Full-Thrust/wiki/Other-Mods'-and-Parts'-RP‐1-Support#rp-1-support-for-other-mods-and-parts)
 
