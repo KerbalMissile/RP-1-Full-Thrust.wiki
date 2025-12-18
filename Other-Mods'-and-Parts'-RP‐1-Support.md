@@ -4,7 +4,7 @@
 
 ### Reusability:
 - GravityIssue
-   - Adds in a Drone Ship for booster landings.
+   - Adds in 2 Drone Ships for booster landings, 1 from SpaceX, and 1 from Blue Origin.
 
 - Kerbal Reusability Expansion
    - Adds in Landing Legs, RCS, and Gridfins for re-usable rockets.
