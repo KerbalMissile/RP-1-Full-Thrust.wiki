@@ -6,7 +6,7 @@
    - Mars Lander 2
    - Mars MOXIE (Perform the MOXIE experiment on the Martian surface)
    - Mars Rover (Duplicate Mars Rover Contract)
-   - Mars Glider (Glide in Mars' atmosphere using an plane with no propulsion methods)
+   - Mars Glider (Glide in Mars' atmosphere using a plane with no propulsion methods)
    - Mars Sample Return (Optional)
 
 - Early Earth Orbital Spaceplanes (A program centered around early orbital spaceplanes)
@@ -26,4 +26,4 @@
 ## Misc. Programs
 
 - 2 Funding Bill Programs (Meant to be used if you want a more relaxed playthrough or want to simulate something like FAM)
-   - Both have completion contracts incase you want to finish them
+   - Both have completion contracts so you can actually finish them
