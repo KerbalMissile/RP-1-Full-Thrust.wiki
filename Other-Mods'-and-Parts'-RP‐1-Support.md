@@ -25,10 +25,10 @@
 
 ### Misc (Will be split up much more in V1.0.0):
 - Near Future Suite
-   - Bunch of near future engines that could exist
+   - Bunch of near future engines, capsules, and parts that could exist
 
 - Far Future Technologies
-   - Bunch of far future technology
+   - Bunch of far future tech, mainly engine or other propulsion systems
 
 - Planetside Exploration Technologies
    - Adds in loads of new base parts and ways to power them!
@@ -44,7 +44,7 @@
 
 ### Power:
 - Luciole
-   - We configured the tiny luciole panel and are working on a fix to remove or move the original tiny one, this is inline with real life based off the first solar powered probe.
+   - We configured the tiny Luciole panel and are working on a fix to remove or move the original tiny one, this is inline with real life based off the first solar powered probe.
 
 ### Satellite:
 - Xingyun-2 Satellite
