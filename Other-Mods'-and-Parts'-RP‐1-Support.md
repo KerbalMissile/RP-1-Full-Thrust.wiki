@@ -23,15 +23,12 @@
 - RealScaleBoosters
    - Added the Ariane V SRB to RP-1, it is supported but just has its RP-1 config set to false, we set it to true.
 
-### Misc (Will be split up much more in V1.0.0):
-- Near Future Suite
-   - Bunch of near future engines, capsules, and parts that could exist
-
 - Far Future Technologies
    - Bunch of far future tech, mainly engine or other propulsion systems
 
-- Planetside Exploration Technologies
-   - Adds in loads of new base parts and ways to power them!
+### Misc:
+- Near Future Suite
+   - Bunch of near future engines, capsules, and parts that could exist
 
 - MirrorShields
    - Adds in Mirror Shields for Interstellar Exploration!
@@ -50,8 +47,15 @@
 - Xingyun-2 Satellite
    - Adds in a Chinese satellite to the game pre-equipped with antennas and solar panels!
 
+### Base Parts:
+
+- Planetside Exploration Technologies
+   - Adds in loads of new base parts and ways to power them!
+
 ### Stock Part Configs:
 - KAL-1000 Controller
    - Adds a controller for controlling robotic parts added by RP-1!
+
+
 
 
